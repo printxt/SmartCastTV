@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SmartCast TV</string>
+    <string name="app_subtitle">DLNA / Miracast TV Receiver</string>
+
+    <string name="status_ready">Ready for Casting</string>
+    <string name="status_playing">Playing</string>
+    <string name="status_paused">Paused</string>
+    <string name="status_buffering">Buffering…</string>
+    <string name="status_stopped">Stopped</string>
+    <string name="status_error">Playback Error</string>
+
+    <string name="card_dlna_title">DLNA Cast Receiver (UPnP DMR)</string>
+    <string name="card_dlna_badge_active">ACTIVE</string>
+    <string name="card_dlna_badge_off">STOPPED</string>
+    <string name="card_dlna_desc">Supports VLC, BubbleUPnP, mobile video apps, and LAN HTTP/HLS casting.</string>
+
+    <string name="card_miracast_title">Miracast Receiver (WFD Sink)</string>
+    <string name="card_miracast_badge_p2p">P2P READY</string>
+    <string name="card_miracast_badge_limited">SYSTEM API LIMITED</string>
+    <string name="card_miracast_desc">Wi-Fi Direct group &amp; RTSP M1–M9 sink server ready. Full native WFD Sink registration requires platform signature or vendor SDK.</string>
+
+    <string name="label_device_name">Device: %1$s</string>
+    <string name="label_ip_address">LAN IP: %1$s</string>
+    <string name="label_dlna_endpoint">DLNA: %1$s</string>
+    <string name="label_miracast_status">Miracast: %1$s</string>
+    <string name="label_crop_status">Crop Mode: %1$s</string>
+    <string name="label_black_bar_info">Bars: T %1$d%% · B %2$d%% · L %3$d%% · R %4$d%%</string>
+    <string name="label_black_bar_none">Bars: None (Fullscreen)</string>
+    <string name="label_hud_hint">Press OK for controls · Press BACK to stop</string>
+
+    <string name="crop_mode_auto">Auto Crop Bars</string>
+    <string name="crop_mode_fill">Force Fill Crop</string>
+    <string name="crop_mode_original">Original Ratio</string>
+
+    <string name="btn_toggle_service">Restart Service</string>
+    <string name="btn_start_service">Start Service</string>
+    <string name="btn_stop_service">Stop Service</string>
+    <string name="btn_crop_mode">Crop: %1$s</string>
+    <string name="btn_rename_device">Rename Device</string>
+    <string name="btn_demo_letterbox">Demo: Cinema Letterbox</string>
+    <string name="btn_demo_pillarbox">Demo: 4:3 Pillarbox</string>
+    <string name="btn_start_p2p">Start Wi-Fi Direct</string>
+    <string name="btn_hud_play_pause">Play / Pause</string>
+    <string name="btn_hud_crop">Cycle Crop</string>
+    <string name="btn_hud_stop">Stop</string>
+
+    <string name="dialog_rename_title">Rename Receiver Device</string>
+    <string name="dialog_rename_hint">e.g. Living Room TV</string>
+    <string name="dialog_save">Save</string>
+    <string name="dialog_cancel">Cancel</string>
+    <string name="default_device_name">SmartCast-TV</string>
+
+    <string name="perm_wifi_needed">Grant Nearby Wi-Fi / Location permission for Wi-Fi Direct discovery</string>
+    <string name="demo_title_letterbox">Demo · 2.39:1 Letterbox Stream</string>
+    <string name="demo_title_pillarbox">Demo · 4:3 Pillarbox Stream</string>
+    <string name="miracast_limitation_note">Note: Non-system Android apps cannot call hidden APIs to register as a native Miracast Sink (CONFIGURE_WIFI_DISPLAY). This app provides the Wi-Fi Direct group manager and RTSP/WFD protocol framework ready for system-signed or vendor SDK integration.</string>
+</resources>

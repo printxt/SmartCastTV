@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">智屏投射 TV</string>
+    <string name="app_subtitle">DLNA / Miracast 电视投屏接收端</string>
+
+    <string name="status_ready">等待投屏连接</string>
+    <string name="status_playing">正在播放</string>
+    <string name="status_paused">已暂停</string>
+    <string name="status_buffering">缓冲中…</string>
+    <string name="status_stopped">已停止</string>
+    <string name="status_error">播放出错</string>
+
+    <string name="card_dlna_title">DLNA 无线投屏 (UPnP DMR)</string>
+    <string name="card_dlna_badge_active">运行中</string>
+    <string name="card_dlna_badge_off">已停止</string>
+    <string name="card_dlna_desc">支持爱奇艺、腾讯视频、B站、VLC、BubbleUPnP 等局域网推送播放</string>
+
+    <string name="card_miracast_title">Miracast 镜像接收 (WFD Sink)</string>
+    <string name="card_miracast_badge_p2p">P2P 就绪</string>
+    <string name="card_miracast_badge_limited">受系统权限限制</string>
+    <string name="card_miracast_desc">已启用 Wi-Fi Direct 群组与 RTSP M1–M9 接收框架；完整系统级 WFD Sink 需平台签名或厂商 SDK。</string>
+
+    <string name="label_device_name">设备名称：%1$s</string>
+    <string name="label_ip_address">局域网地址：%1$s</string>
+    <string name="label_dlna_endpoint">DLNA 服务：%1$s</string>
+    <string name="label_miracast_status">Miracast：%1$s</string>
+    <string name="label_crop_status">画面裁剪：%1$s</string>
+    <string name="label_black_bar_info">黑边检测：上 %1$d%% · 下 %2$d%% · 左 %3$d%% · 右 %4$d%%</string>
+    <string name="label_black_bar_none">黑边检测：全屏无黑边</string>
+    <string name="label_hud_hint">按遥控器 OK 显示/隐藏菜单 · 按返回键退出播放</string>
+
+    <string name="crop_mode_auto">自动去黑边（全屏）</string>
+    <string name="crop_mode_fill">强制铺满裁剪</string>
+    <string name="crop_mode_original">原始比例</string>
+
+    <string name="btn_toggle_service">重启投屏服务</string>
+    <string name="btn_start_service">启动投屏服务</string>
+    <string name="btn_stop_service">停止投屏服务</string>
+    <string name="btn_crop_mode">去黑边：%1$s</string>
+    <string name="btn_rename_device">修改设备名</string>
+    <string name="btn_demo_letterbox">演示：电影黑边自动裁剪</string>
+    <string name="btn_demo_pillarbox">演示：4:3 左右黑边裁剪</string>
+    <string name="btn_start_p2p">开启 Wi-Fi Direct</string>
+    <string name="btn_hud_play_pause">播放 / 暂停</string>
+    <string name="btn_hud_crop">切换裁剪</string>
+    <string name="btn_hud_stop">退出播放</string>
+
+    <string name="dialog_rename_title">修改投屏设备名称</string>
+    <string name="dialog_rename_hint">例如：客厅电视</string>
+    <string name="dialog_save">保存</string>
+    <string name="dialog_cancel">取消</string>
+    <string name="default_device_name">智屏投射-客厅TV</string>
+
+    <string name="perm_wifi_needed">请授予附近 Wi-Fi / 位置权限以启用 Wi-Fi Direct 发现</string>
+    <string name="demo_title_letterbox">测试演示 · 2.39:1 上下黑边画面</string>
+    <string name="demo_title_pillarbox">测试演示 · 4:3 左右黑边画面</string>
+    <string name="miracast_limitation_note">提示：原生非系统签名的 Android 应用无法调用隐藏 API 注册为系统级 Miracast Sink（CONFIGURE_WIFI_DISPLAY）。本应用已完整实现 Wi-Fi Direct 群组与 RTSP/WFD 协议框架，并可在具备系统签名/厂商 SDK 的设备上直接接入。</string>
+</resources>
